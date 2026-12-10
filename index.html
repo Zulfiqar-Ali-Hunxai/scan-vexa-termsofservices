@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Terms of Service for ScanVexa, a document scanning and PDF management application by NorthLoopTech.">
+  <meta name="theme-color" content="#123b35">
+  <title>Terms of Service | ScanVexa</title>
+  <style>
+    :root {
+      --green-950: #102f2b;
+      --green-900: #123b35;
+      --green-700: #176b5b;
+      --green-100: #e8f3ef;
+      --ink: #1d2927;
+      --muted: #63716e;
+      --line: #e5ebe8;
+      --surface: #ffffff;
+      --page: #f4f7f6;
+      --gold: #d6ad62;
+      --shadow: 0 18px 55px rgba(18, 59, 53, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--green-700); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      background: var(--green-950);
+      color: #fff;
+      border-bottom: 3px solid var(--gold);
+    }
+    .topbar-inner {
+      width: min(1100px, calc(100% - 40px));
+      margin: auto;
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 750; letter-spacing: .2px; }
+    .brand-mark {
+      width: 38px; height: 38px; display: grid; place-items: center;
+      border: 1px solid rgba(255,255,255,.28); border-radius: 11px;
+      color: #fff; font-size: 19px; font-weight: 800;
+    }
+    .brand small { display: block; color: #b9d0c9; font-size: 11px; font-weight: 500; letter-spacing: 1.4px; text-transform: uppercase; }
+    .top-label { color: #d5e4df; font-size: 13px; }
+    .hero {
+      background: linear-gradient(135deg, var(--green-900), #1d6658);
+      color: #fff;
+      padding: 62px 20px 74px;
+    }
+    .hero-inner { width: min(900px, 100%); margin: auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: #d7e9e2; font-size: 12px; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase;
+    }
+    .eyebrow:before { content: ""; width: 22px; height: 2px; background: var(--gold); }
+    h1 { margin: 15px 0 12px; font-size: clamp(34px, 6vw, 52px); line-height: 1.12; letter-spacing: -1.7px; }
+    .hero p { max-width: 680px; margin: 0; color: #d9e8e3; font-size: 17px; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 12px 26px; margin-top: 27px; color: #e3efeb; font-size: 13px; }
+    .meta-row span { display: inline-flex; align-items: center; gap: 8px; }
+    .meta-row strong { color: #fff; font-weight: 650; }
+    .layout {
+      width: min(1100px, calc(100% - 40px));
+      margin: -28px auto 70px;
+      display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 26px;
+      align-items: start;
+    }
+    .toc, .content { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); }
+    .toc { padding: 22px 18px; position: sticky; top: 20px; }
+    .toc h2 { margin: 0 0 13px; font-size: 12px; color: var(--muted); letter-spacing: 1.2px; text-transform: uppercase; }
+    .toc a { display: block; padding: 7px 9px; border-radius: 8px; color: #52615d; font-size: 13px; line-height: 1.4; }
+    .toc a:hover { background: var(--green-100); color: var(--green-900); text-decoration: none; }
+    .content { padding: clamp(24px, 5vw, 48px); }
+    .intro-note {
+      padding: 17px 19px; border-left: 3px solid var(--gold);
+      background: #fbfaf6; border-radius: 0 10px 10px 0;
+      color: #58635f; font-size: 14px; margin-bottom: 34px;
+    }
+    section { scroll-margin-top: 24px; padding: 0 0 27px; margin: 0 0 28px; border-bottom: 1px solid var(--line); }
+    section:last-of-type { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+    h2.section-title { display: flex; align-items: baseline; gap: 12px; margin: 0 0 13px; color: var(--green-900); font-size: 21px; line-height: 1.35; letter-spacing: -.35px; }
+    .num { color: var(--gold); font-size: 13px; font-weight: 800; letter-spacing: .5px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 9px 0 13px; padding-left: 22px; }
+    li { margin: 5px 0; padding-left: 3px; }
+    li::marker { color: var(--green-700); }
+    .subhead { color: var(--green-900); font-weight: 700; margin: 15px 0 5px; }
+    .contact-card {
+      margin-top: 20px; padding: 21px; background: var(--green-100);
+      border: 1px solid #d5e8df; border-radius: 13px;
+    }
+    .contact-card strong { color: var(--green-950); }
+    .footer {
+      background: var(--green-950); color: #c7d8d2; padding: 27px 20px;
+      text-align: center; font-size: 13px;
+    }
+    .footer strong { color: #fff; }
+    .footer a { color: #e1c58d; }
+    @media (max-width: 800px) {
+      .layout { grid-template-columns: 1fr; margin-top: -24px; }
+      .toc { position: static; }
+      .toc nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 8px; }
+      .hero { padding: 48px 20px 62px; }
+    }
+    @media (max-width: 480px) {
+      .topbar-inner { width: calc(100% - 30px); min-height: 64px; }
+      .top-label { display: none; }
+      .layout { width: calc(100% - 24px); }
+      .content { padding: 23px 19px; }
+      .toc nav { grid-template-columns: 1fr; }
+      .meta-row { flex-direction: column; gap: 8px; }
+      h2.section-title { font-size: 19px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .topbar, .hero, .toc, .footer { display: none; }
+      .layout { display: block; width: 100%; margin: 0; }
+      .content { border: 0; box-shadow: none; padding: 0; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">S</div>
+        <div>ScanVexa<small>by NorthLoopTech</small></div>
+      </div>
+      <div class="top-label">Legal &amp; Policies</div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Legal information</div>
+      <h1>Terms of Service</h1>
+      <p>Please read these terms carefully before using ScanVexa. They explain the conditions that apply when you access and use our document scanning and PDF management tools.</p>
+      <div class="meta-row">
+        <span>Application: <strong>ScanVexa</strong></span>
+        <span>Developer: <strong>NorthLoopTech</strong></span>
+        <span>Effective date: <strong>December 10, 2026</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <main class="layout">
+    <aside class="toc">
+      <h2>On this page</h2>
+      <nav>
+        <a href="#introduction">1. Introduction</a>
+        <a href="#features">2. Features and Services</a>
+        <a href="#permissions">3. Permissions</a>
+        <a href="#storage">4. Storage and User Content</a>
+        <a href="#acceptable-use">5. Acceptable Use</a>
+        <a href="#sharing">6. Sharing and Distribution</a>
+        <a href="#third-party">7. Third-Party Services</a>
+        <a href="#intellectual-property">8. Intellectual Property</a>
+        <a href="#accuracy">9. Accuracy and Reliability</a>
+        <a href="#warranties">10. Disclaimer of Warranties</a>
+        <a href="#liability">11. Limitation of Liability</a>
+        <a href="#updates">12. Updates and Availability</a>
+        <a href="#termination">13. Termination</a>
+        <a href="#changes">14. Changes to These Terms</a>
+        <a href="#law">15. Applicable Laws</a>
+        <a href="#contact">16. Contact</a>
+      </nav>
+    </aside>
+
+    <article class="content">
+      <div class="intro-note">
+        By downloading, accessing, or using ScanVexa, you agree to these Terms of Service. If you do not agree with these terms, please discontinue using the application.
+      </div>
+
+      <section id="introduction">
+        <h2 class="section-title"><span class="num">01</span> Introduction</h2>
+        <p>Welcome to ScanVexa, a document scanning and PDF management application developed by NorthLoopTech.</p>
+        <p>ScanVexa provides tools that allow users to scan physical documents, convert images into PDF files, manage PDF documents, compress files, and share documents.</p>
+      </section>
+
+      <section id="features">
+        <h2 class="section-title"><span class="num">02</span> Application Features and Services</h2>
+        <p>ScanVexa provides the following features:</p>
+        <ul>
+          <li><strong>Document Scanning:</strong> Scan physical documents using your device's camera.</li>
+          <li><strong>Image to PDF Conversion:</strong> Convert images into PDF documents.</li>
+          <li><strong>PDF to Image Conversion:</strong> Convert PDF pages into image files.</li>
+          <li><strong>PDF Merging:</strong> Combine multiple PDF documents into one file.</li>
+          <li><strong>PDF Splitting:</strong> Separate PDF documents into individual pages or selected sections.</li>
+          <li><strong>PDF Compression:</strong> Reduce the file size of PDF documents.</li>
+          <li><strong>Image Compression:</strong> Reduce image file sizes.</li>
+          <li><strong>Document Storage:</strong> Save and access scanned documents and processed files through your device's local storage.</li>
+          <li><strong>File Sharing:</strong> Share saved documents and generated files using supported sharing options on your device.</li>
+        </ul>
+        <p>Features may be updated, modified, added, or discontinued as the application evolves.</p>
+      </section>
+
+      <section id="permissions">
+        <h2 class="section-title"><span class="num">03</span> Camera and File Access Permissions</h2>
+        <p>ScanVexa may request access to certain device features to provide its functionality.</p>
+        <p class="subhead">Camera Permission</p>
+        <p>Camera access is required when you use the document scanning feature. It allows you to capture images of physical documents and convert them into digital files.</p>
+        <p class="subhead">File and Storage Access</p>
+        <p>File access is required to select images and PDF documents, save processed files, and manage documents through the application.</p>
+        <p>You can manage or revoke applicable permissions through your device settings. However, disabling certain permissions may prevent related application features from working correctly.</p>
+      </section>
+
+      <section id="storage">
+        <h2 class="section-title"><span class="num">04</span> Document Storage and User Content</h2>
+        <p>ScanVexa is designed to process and store scanned documents and generated files in your device's local storage.</p>
+        <p>You retain ownership of the documents, images, and other files that you create, scan, import, or process using the application.</p>
+        <p>You are responsible for:</p>
+        <ul>
+          <li>Maintaining backups of important documents.</li>
+          <li>Ensuring that your device has sufficient storage space.</li>
+          <li>Protecting your device against unauthorized access.</li>
+          <li>Reviewing documents before sharing them.</li>
+          <li>Ensuring that you have the legal right to scan, modify, and share imported content.</li>
+        </ul>
+        <p>NorthLoopTech does not claim ownership of your personal documents or files.</p>
+        <p>Uninstalling the application, clearing application data, deleting files, or experiencing device failure may result in the loss of locally stored documents. You should maintain independent backups of important files.</p>
+      </section>
+
+      <section id="acceptable-use">
+        <h2 class="section-title"><span class="num">05</span> Acceptable Use</h2>
+        <p>You agree to use ScanVexa only for lawful and legitimate purposes.</p>
+        <p>You must not:</p>
+        <ul>
+          <li>Scan, reproduce, or distribute documents without appropriate authorization.</li>
+          <li>Use the application to create or distribute fraudulent, forged, or misleading documents.</li>
+          <li>Violate copyright, intellectual property, privacy, or other applicable laws.</li>
+          <li>Use the application for illegal activities.</li>
+          <li>Attempt to interfere with, reverse engineer, or disrupt the application's operation.</li>
+          <li>Use the application to infringe upon the rights of other individuals or organizations.</li>
+        </ul>
+        <p>You are solely responsible for your use of the application and the content you create or share through it.</p>
+      </section>
+
+      <section id="sharing">
+        <h2 class="section-title"><span class="num">06</span> Document Sharing and Distribution</h2>
+        <p>ScanVexa provides document-sharing functionality that allows you to share scanned documents, PDFs, and processed files through supported applications and services.</p>
+        <p>When you choose to share a file, you are responsible for selecting the intended recipient and reviewing the content before sending it.</p>
+        <p>Once a document is shared with another person or third-party service, its subsequent handling may be governed by that recipient's or service provider's own terms and privacy policies.</p>
+        <p>NorthLoopTech is not responsible for the unauthorized redistribution or misuse of files after you voluntarily share them.</p>
+      </section>
+
+      <section id="third-party">
+        <h2 class="section-title"><span class="num">07</span> Advertisements and Third-Party Services</h2>
+        <p>ScanVexa may display advertisements provided by third-party advertising services, including Google AdMob.</p>
+        <p>These advertising services may use device information, advertising identifiers, and other permitted information to deliver, measure, and personalize advertisements, subject to applicable settings, consent requirements, and privacy policies.</p>
+        <p>ScanVexa may also rely on third-party Android services and applications to support file selection and document sharing.</p>
+        <p>Third-party services operate independently and may have their own terms, conditions, and privacy policies.</p>
+        <p>For more information about data practices, please review our Privacy Policy:</p>
+        <p><strong>Privacy Policy:</strong> <span style="color:#9a5b16">[Add your published ScanVexa Privacy Policy URL before uploading]</span></p>
+      </section>
+
+      <section id="intellectual-property">
+        <h2 class="section-title"><span class="num">08</span> Intellectual Property</h2>
+        <p>The ScanVexa application, including its name, logo, interface design, branding, software, and original content, is owned by or licensed to NorthLoopTech and is protected by applicable intellectual property laws.</p>
+        <p>You may use the application for personal or lawful professional purposes in accordance with these Terms.</p>
+        <p>You may not copy, modify, redistribute, sell, or commercially exploit the application's software, branding, or protected materials without prior written authorization, except where permitted by applicable law.</p>
+        <p>These terms do not transfer ownership of user-generated documents or imported content to NorthLoopTech.</p>
+      </section>
+
+      <section id="accuracy">
+        <h2 class="section-title"><span class="num">09</span> Accuracy and Reliability of Documents</h2>
+        <p>ScanVexa provides document scanning, conversion, compression, and PDF management tools.</p>
+        <p>Although we aim to provide reliable functionality, we do not guarantee that:</p>
+        <ul>
+          <li>Every scanned document will be captured perfectly.</li>
+          <li>OCR or document recognition, where available, will always be accurate.</li>
+          <li>PDF or image conversion will preserve every original formatting detail.</li>
+          <li>Compression will maintain the original quality of every file.</li>
+          <li>Every generated file will be compatible with all third-party applications.</li>
+          <li>The application will operate without interruptions or technical errors.</li>
+        </ul>
+        <p>Users should review generated files before using them for official, legal, educational, financial, or professional purposes.</p>
+        <p>ScanVexa is a document management utility and does not provide legal certification, notarization, or verification of document authenticity.</p>
+      </section>
+
+      <section id="warranties">
+        <h2 class="section-title"><span class="num">10</span> Disclaimer of Warranties</h2>
+        <p>ScanVexa is provided on an "AS IS" and "AS AVAILABLE" basis, to the extent permitted by applicable law.</p>
+        <p>NorthLoopTech makes no unconditional warranties regarding the availability, accuracy, reliability, suitability, or uninterrupted operation of the application.</p>
+        <p>We may periodically release updates, maintenance improvements, or technical changes to enhance the application's performance and security.</p>
+        <p>Nothing in these Terms excludes any consumer rights or statutory protections that cannot legally be excluded.</p>
+      </section>
+
+      <section id="liability">
+        <h2 class="section-title"><span class="num">11</span> Limitation of Liability</h2>
+        <p>To the maximum extent permitted by applicable law, NorthLoopTech shall not be liable for:</p>
+        <ul>
+          <li>Loss of locally stored documents resulting from device failure, accidental deletion, or user actions.</li>
+          <li>Errors or formatting changes during scanning, conversion, or compression.</li>
+          <li>Issues caused by unsupported devices, operating system changes, or third-party applications.</li>
+          <li>Unauthorized access to documents resulting from inadequate device security.</li>
+          <li>Losses arising from the user's improper or unlawful use of the application.</li>
+        </ul>
+        <p>Nothing in this section limits liability where such limitation is prohibited by applicable law.</p>
+      </section>
+
+      <section id="updates">
+        <h2 class="section-title"><span class="num">12</span> Application Updates and Availability</h2>
+        <p>NorthLoopTech may update ScanVexa to introduce new features, improve performance, resolve bugs, or address security concerns.</p>
+        <p>Some updates may be necessary to maintain compatibility with supported Android versions and third-party services.</p>
+        <p>We reserve the right to modify, suspend, or discontinue any feature or part of the application where reasonably necessary, subject to applicable laws.</p>
+      </section>
+
+      <section id="termination">
+        <h2 class="section-title"><span class="num">13</span> Termination of Use</h2>
+        <p>You may stop using ScanVexa at any time by discontinuing its use or uninstalling it from your device.</p>
+        <p>We may restrict or discontinue access to the application where necessary to address misuse, security concerns, legal requirements, or violations of these Terms, subject to applicable law.</p>
+        <p>Termination does not remove any obligations or liabilities that arose before termination.</p>
+      </section>
+
+      <section id="changes">
+        <h2 class="section-title"><span class="num">14</span> Changes to These Terms</h2>
+        <p>NorthLoopTech may revise these Terms of Service from time to time to reflect changes in application functionality, legal requirements, or business practices.</p>
+        <p>Updated terms will be published on this page with a revised Effective Date.</p>
+        <p>Your continued use of ScanVexa after updated terms become effective constitutes acceptance of the revised terms, to the extent permitted by applicable law.</p>
+      </section>
+
+      <section id="law">
+        <h2 class="section-title"><span class="num">15</span> Applicable Laws</h2>
+        <p>Your use of ScanVexa is subject to the applicable laws and regulations of the jurisdictions in which the application is made available.</p>
+        <p>Nothing in these Terms is intended to restrict any mandatory consumer rights or legal protections available to users under applicable law.</p>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title"><span class="num">16</span> Contact Information</h2>
+        <p>If you have questions, concerns, or requests regarding these Terms of Service, please contact us:</p>
+        <div class="contact-card">
+          <p><strong>Developer:</strong> NorthLoopTech</p>
+          <p><strong>Application:</strong> ScanVexa</p>
+          <p><strong>Email:</strong> <a href="mailto:scanvexaoffical@gmail.com">scanvexaoffical@gmail.com</a></p>
+        </div>
+        <p style="margin-top:20px"><strong>Thank you for using ScanVexa!</strong><br>Developed with care by NorthLoopTech.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <strong>ScanVexa</strong> · Developed by NorthLoopTech<br>
+    Questions? <a href="mailto:scanvexaoffical@gmail.com">Contact Support</a>
+  </footer>
+</body>
+</html>
